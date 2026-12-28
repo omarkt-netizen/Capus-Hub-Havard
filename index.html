@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub Havard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header class="site-header">
+    <a class="logo" href="#accueil">Campus Hub Havard</a>
+ 
+    <nav>
+        <ul>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#activites">Activités</a></li>
+            <li><a href="#planning">Planning</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#Evénement">Evénements</a></li>
+        </ul>
+    </nav>
+</header>
+
+ 
+    <main id="accueil">
+        <section class="hero" id="accueil">
+    <p class="intro">L'esprit de Havard commence ICI</p>
+    <h2>Bienvenue à Campus Hub Havard</h2>
+    <p>Découvrez les activités, les événements et les ressources de votre campus.</p>
+    <a class="btn" href="#contact">A l'exploration de notre monde</a>
+</section>
+<section id="apropos" class="section">
+    <h2>À propos du campus</h2>
+ 
+    <div class="about-layout">
+        <img src="images/campus.jpg" alt="Vue du campus">
+        <div>
+            <p>Campus Hub Havard vous guide dans votre nouvelle Vie d'étudiant.</p>
+            <p>PVenez découvrir notre Club et vivez une Vie d'etudiant à la hauteur de vos ambitions.</p>
+            <a href="https://www.harvard.edu/campus/">Découvrir le Campus Havard</a>
+        </div>
+    </div>
+</section>
+<section id="activites" class="section">
+    <h2>Nos activités</h2>
+ 
+    <div class="cards">
+        <article class="card">
+            <h3>Club de programmation</h3>
+            <p>Ateliers de developpement, langage Python.</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club d'aeronotique</h3>
+            <p>Des activités de simulation de pilotage et de modélisation aéronotique.</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club de stratégie </h3>
+            <p>Cartographe, jeux de mémoire, médélisation.</p>
+        </article>
+        <article class="card">
+            <h3>Club robotique</h3>
+            <p>Programtion des robos, modélisation, et conception.</p>
+
+        </article>
+    </div>
+</section>
+<section class="section">
+    <h2>Prochains événements</h2>
+  <ul class="event-list">
+        <li><strong>Atelier HTML/CSS</strong> – Lundi à 10h</li>
+        <li><strong>Journée sportive</strong> – Mercredi à 14h</li>
+        <li><strong>Rencontre des clubs</strong> – Vendredi à 9h</li>
+        <li><strong>Jounée robotique </strong> – Jeudi à 14hh</li>
+        <li><strong>Le monde de la stratégie</strong> – Mardi à 9h</li>
+    </ul>
+</section>
+ 
+<section id="planning" class="section">
+    <h2>Planning de la semaine</h2>
+    <table>
+        <thead>
+            <tr><th>Jour</th><th>Activité</th><th>Horaire</th><th>Lieu</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lundi</td><td>Atelier Web</td><td>10h – 12h</td><td>Salle 101</td></tr>
+            <tr><td>Mercredi</td><td>Sport</td><td>14h – 16h</td><td>Stade</td></tr>
+            <tr><td>Vendredi</td><td>Club créativité</td><td>9h – 11h</td><td>Salle 202</td></tr>
+            <tr><td>Jeudi</td><td>Club robotique</td><td>14h – 16h</td><td>Laboratoire</td></tr>
+            
+        </tbody>
+    </table>
+</section>
+<section id="contact" class="section">
+    <h2>Contact et inscription</h2>
+ 
+    <form>
+        <label for="name">Nom complet</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+        <label for="tel">Numéro de tel</label>
+        <input type="tel" id="tel" name="tel" placeholder="+34644475675" required>
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+ 
+        <label for="club">Club souhaité</label>
+        <select id="club" name="club" required>
+            <option value="">Choisir un club</option>
+            <option value="informatique">Club informatique</option>
+            <option value="sport">Club sportif</option>
+            <option value="creativite">Club créativité</option>
+            <option value="robotique">Club robotique</option>
+        </select>
+ 
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+ 
+        <button type="submit">Envoyer</button>
+    </form>
+    <p>Formulaire de démonstration : aucun serveur ne reçoit les données.</p>
+</section>
+
+        <p>Bienvenue sur notre site étudiant !</p>
+    </main>
+ 
+   <footer class="site-footer">
+    <p>© 2026 Campus Hub – Projet pédagogique</p>
+    <p>Contact : <a href="mailto:contact@campushubhavard.us">contact@campushubhavard.us</a></p>
+    <p>Site du campus : <a href="https://www.harvard.edu/campus/" >Visitez notre campus</a></p>
+    <a href="#accueil">Retour en haut</a>
+</footer>
+
+ 
+</body>
+</html>
